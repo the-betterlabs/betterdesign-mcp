@@ -8,14 +8,15 @@
   },
   "plugins": [
     {
-      "name": "betterdesign-ai",
+      "name": "design-better",
       "source": "./claude-code",
       "description": "A library of app and website screens designed by people. Search it, then build from a screen and its project's design.md.",
       "category": "design",
-      "displayName": "betterdesign.ai"
+      "displayName": "Design Better"
     }
   ],
   "renames": {
-    "betterdesign": "betterdesign-ai"
+    "betterdesign": "design-better",
+    "betterdesign-ai": "design-better"
   }
 }

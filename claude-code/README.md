@@ -1,4 +1,4 @@
-# betterdesign.ai
+# Design Better
 
 betterdesign.ai is a library of app and website screens designed by people. This plugin lets Claude search that library and build from a screen you choose, using the screen's image for layout and its project's design.md for the exact colours, type, spacing and components.
 
@@ -7,7 +7,7 @@ betterdesign.ai is a library of app and website screens designed by people. This
 Inside Claude Code, run:
 
 ```
-/plugin install betterdesign-ai --marketplace the-betterlabs/betterdesign-mcp
+/plugin install design-better --marketplace the-betterlabs/betterdesign-mcp
 ```
 
 Choose **Install for you**.
@@ -21,7 +21,7 @@ A betterdesign.ai account on a paid plan, and an API key from Settings → API k
 Ask for a screen in plain words, for example "find an iOS onboarding screen on betterdesign.ai", or run:
 
 ```
-/betterdesign-ai:find iOS onboarding
+/design-better:find iOS onboarding
 ```
 
 Claude searches, shows the matches as a numbered list, and waits for you to pick one. It then fetches that screen and its design.md, and can build from them in your project's own stack.
@@ -40,7 +40,7 @@ Searching is free. Fetching a screen uses 1 credit from your plan, the same cred
 
 ## What the plugin contains
 
-- One skill, `find`, which is the `/betterdesign-ai:find` command.
+- One skill, `find`, which is the `/design-better:find` command.
 - One connection to the betterdesign.ai MCP server at `https://betterdesign.ai/api/mcp`. It has three tools: `search_screens` and `get_account` only read, and `get_screen` reads a screen and uses 1 credit.
 
 ## What it sends and receives
@@ -52,7 +52,7 @@ The plugin sends your API key and your search words or the chosen screen's id to
 If you revoke a key or want to use a different one, run this inside Claude Code, in the terminal or in the desktop app's Code tab:
 
 ```
-/plugin configure betterdesign-ai@betterdesign-ai
+/plugin configure design-better@betterdesign-ai
 ```
 
 Paste the new key, save, and start a new session. If tools stop working with a message about an invalid or revoked key, this is the fix.
