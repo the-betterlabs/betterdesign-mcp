@@ -1,7 +1,7 @@
 {
   "name": "design-better",
   "displayName": "Design Better",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "A library of app and website screens designed by people. Search it, then build from a screen and its project's design.md.",
   "author": {
     "name": "betterlabs",
@@ -20,7 +20,7 @@
     "api_key": {
       "type": "string",
       "title": "betterdesign.ai API key",
-      "description": "Generate one at betterdesign.ai under Settings, API keys. It starts with bdmcp_.",
+      "description": "Generate one at betterdesign.ai under Settings, MCP. It starts with bdmcp_.",
       "required": true,
       "sensitive": true
     }

@@ -8,7 +8,7 @@ The setup steps are in the guide: [Connect your AI tool](https://docs.betterdesi
 
 ## What you need
 
-A betterdesign.ai account on a paid plan, and an API key from Settings → API keys. Claude asks for the key during setup and keeps it in your system's secure storage.
+A betterdesign.ai account on a paid plan, and an API key from Settings → MCP. Claude asks for the key during setup and keeps it in your system's secure storage.
 
 ## How to use it
 
@@ -43,8 +43,8 @@ If you revoke a key or want to use a different one, follow "Changing or revoking
 
 ## Troubleshooting
 
-- **"Invalid or revoked API key"**: generate a new key in Settings → API keys, then follow "Changing your API key" above.
-- **"This API key is connected to …"**: each key works with one AI tool. Generate a separate key for Claude Code, or release the key in Settings → API keys.
+- **"Invalid or revoked API key"**: generate a new key in Settings → MCP, then follow "Changing your API key" above.
+- **"This API key is connected to …"**: each key works with one AI tool. Generate a separate key for Claude Code, or release the key in Settings → MCP.
 - **"This account is on the free plan"**: the plugin works on paid plans only. Upgrade at https://betterdesign.ai/pricing; the same key then works.
 - **"Out of credits"**: credits reset at the start of your next billing cycle. Searching stays free.
 - **The tools do not appear**: check that you entered your API key (see "Changing your API key" above), then start a new session.

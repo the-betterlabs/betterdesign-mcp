@@ -7,7 +7,7 @@ Connects AI tools to betterdesign.ai, a library of app and website screens desig
 The setup steps, including how to change your API key and how to move from the
 plugin's old name, are in the guide: [Connect your AI tool](https://docs.betterdesign.ai/ai-tools/connect-your-ai/).
 
-You need a paid betterdesign.ai plan and an API key from Settings → API keys.
+You need a paid betterdesign.ai plan and an API key from Settings → MCP.
 
 - Searching is free.
 - Fetching a screen uses 1 credit and returns its image and its project's
