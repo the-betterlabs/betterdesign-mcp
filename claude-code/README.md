@@ -4,17 +4,19 @@ betterdesign.ai is a library of app and website screens designed by people. This
 
 ## Install
 
-Inside Claude Code, run:
+Set the plugin up in the terminal, because the Claude desktop app does not ask for the API key. After that it works in both the terminal and the desktop app's Code tab.
+
+Open a terminal, run `claude`, then run:
 
 ```
 /plugin install design-better --marketplace the-betterlabs/betterdesign-mcp
 ```
 
-Choose **Install for you**.
+Choose **Install for you**, paste your API key when Claude asks for it, then start a new session.
 
 ## What you need
 
-A betterdesign.ai account on a paid plan, and an API key from Settings → API keys. Claude asks for the key when you install the plugin and keeps it in your system's secure storage. You can change it later with `/plugin configure`.
+A betterdesign.ai account on a paid plan, and an API key from Settings → API keys. Claude asks for the key when you install the plugin and keeps it in your system's secure storage. You can change it later; see "Changing your API key" below.
 
 ## How to use it
 
@@ -49,7 +51,7 @@ The plugin sends your API key and your search words or the chosen screen's id to
 
 ## Changing your API key
 
-If you revoke a key or want to use a different one, run this inside Claude Code, in the terminal or in the desktop app's Code tab:
+If you revoke a key or want to use a different one, run this inside Claude Code in the terminal:
 
 ```
 /plugin configure design-better@betterdesign-ai
@@ -63,7 +65,7 @@ Paste the new key, save, and start a new session. If tools stop working with a m
 - **"This API key is connected to …"**: each key works with one AI tool. Generate a separate key for Claude Code, or release the key in Settings → API keys.
 - **"This account is on the free plan"**: the plugin works on paid plans only. Upgrade at https://betterdesign.ai/pricing; the same key then works.
 - **"Out of credits"**: credits reset at the start of your next billing cycle. Searching stays free.
-- **The tools do not appear**: start a new Claude Code session after installing or changing the key.
+- **The tools do not appear**: check that you entered your API key (see "Changing your API key" above), then start a new Claude Code session.
 
 ## Support
 
